@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>FR-PAY-Payment Success</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a71afc9b-2f39-4612-a936-7acb6b1b0fe8</testCaseGuid>
+</TestCaseEntity>

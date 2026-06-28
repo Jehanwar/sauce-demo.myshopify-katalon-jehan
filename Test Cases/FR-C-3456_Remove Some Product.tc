@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>FR-C-3456_Remove Some Product</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6725314c-d901-4ee4-8909-17b13d28e6f1</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>FR-DEL-111_Fill_Delivery_Valid</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4f59a42e-58ba-4822-8a30-3de1d94e961e</testCaseGuid>
+</TestCaseEntity>

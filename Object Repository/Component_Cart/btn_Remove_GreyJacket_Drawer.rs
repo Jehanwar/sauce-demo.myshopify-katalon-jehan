@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>btn_Remove_GreyJacket_Drawer</name>
+   <tag></tag>
+   <elementGuidId>32911e87-d3ec-49fc-a562-8d94cd5de5d3</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.removeLine[href*='line=3']</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>.removeline[href*='line=3']</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>CSS</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+</WebElementEntity>
